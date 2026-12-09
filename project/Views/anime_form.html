@@ -1,0 +1,16 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=anime&action=save">
+  <input type="hidden" name="id" value="{{id}}">
+  <label>Judul</label>
+  <input type="text" name="judul" value="{{judul}}" required>
+  <label>Tahun Rilis</label>
+  <input type="number" name="tahun_rilis" value="{{tahun_rilis}}" min="1950" max="2100" required>
+  <label>Jumlah Episode</label>
+  <input type="number" name="jumlah_episode" value="{{jumlah_episode}}" min="1" required>
+  <label>Studio</label>
+  <select name="studio_id" required>{{studio_options}}</select>
+  <label>Genre</label>
+  <select name="genre_id" required>{{genre_options}}</select>
+  <p><button class="btn" type="submit">Simpan</button>
+     <a class="btn btn-abu" href="index.php?entity=anime">Batal</a></p>
+</form>

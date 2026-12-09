@@ -1,0 +1,10 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=studio&action=save">
+  <input type="hidden" name="id" value="{{id}}">
+  <label>Nama Studio</label>
+  <input type="text" name="nama" value="{{nama}}" required>
+  <label>Negara</label>
+  <input type="text" name="negara" value="{{negara}}" required>
+  <p><button class="btn" type="submit">Simpan</button>
+     <a class="btn btn-abu" href="index.php?entity=studio">Batal</a></p>
+</form>

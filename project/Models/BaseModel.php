@@ -1,0 +1,30 @@
+<?php
+// Model dasar: operasi umum yang dipakai semua tabel
+abstract class BaseModel
+{
+    protected $pdo;
+    protected $table;
+
+    public function __construct(PDO $pdo)
+    {
+        $this->pdo = $pdo;
+    }
+
+    public function getAll()
+    {
+        return $this->pdo->query("SELECT * FROM {$this->table} ORDER BY id")->fetchAll();
+    }
+
+    public function find($id)
+    {
+        $stmt = $this->pdo->prepare("SELECT * FROM {$this->table} WHERE id = ?");
+        $stmt->execute([$id]);
+        return $stmt->fetch();
+    }
+
+    public function delete($id)
+    {
+        $stmt = $this->pdo->prepare("DELETE FROM {$this->table} WHERE id = ?");
+        $stmt->execute([$id]);
+    }
+}

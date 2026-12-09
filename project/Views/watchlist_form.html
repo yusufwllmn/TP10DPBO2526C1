@@ -1,0 +1,16 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=watchlist&action=save">
+  <input type="hidden" name="id" value="{{id}}">
+  <label>Anime</label>
+  <select name="anime_id" required>{{anime_options}}</select>
+  <label>Status</label>
+  <select name="status" required>{{status_options}}</select>
+  <label>Episode Terakhir Ditonton</label>
+  <input type="number" name="episode_terakhir" value="{{episode_terakhir}}" min="0" required>
+  <label>Rating (1-10, boleh kosong)</label>
+  <input type="number" name="rating" value="{{rating}}" min="1" max="10">
+  <label>Catatan</label>
+  <textarea name="catatan" rows="3">{{catatan}}</textarea>
+  <p><button class="btn" type="submit">Simpan</button>
+     <a class="btn btn-abu" href="index.php?entity=watchlist">Batal</a></p>
+</form>

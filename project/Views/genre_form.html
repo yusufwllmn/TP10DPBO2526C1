@@ -1,0 +1,8 @@
+<h2>{{judul_form}}</h2>
+<form method="post" action="index.php?entity=genre&action=save">
+  <input type="hidden" name="id" value="{{id}}">
+  <label>Nama Genre</label>
+  <input type="text" name="nama" value="{{nama}}" required>
+  <p><button class="btn" type="submit">Simpan</button>
+     <a class="btn btn-abu" href="index.php?entity=genre">Batal</a></p>
+</form>
